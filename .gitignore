@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+words.json
+*.wav
+*.mp3
+parakeet-model/
