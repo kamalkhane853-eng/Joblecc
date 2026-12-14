@@ -73,6 +73,13 @@ digits ("10") count as misses, so a few percent of undercount is normal.
 `words.json` is a list of `{"word", "start"}` objects, `start` in seconds
 from the beginning of the audio, words lowercased, in spoken order.
 
+## Example
+
+[`examples/words.json`](examples/words.json) is real measured output from a
+28-second explainer voiceover ("Almost every passenger jet flies on an
+engine from GE, Rolls-Royce, or Pratt & Whitney..."): 70 words with start
+times, used to sync that film's animation beats to the narration.
+
 ## Limitations
 
 - English narration is what this is tested on; accuracy follows the model.

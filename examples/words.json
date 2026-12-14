@@ -1,0 +1,282 @@
+[
+ {
+  "word": "almost",
+  "start": 0.0
+ },
+ {
+  "word": "every",
+  "start": 0.64
+ },
+ {
+  "word": "passenger",
+  "start": 0.96
+ },
+ {
+  "word": "jet",
+  "start": 1.68
+ },
+ {
+  "word": "flies",
+  "start": 2.08
+ },
+ {
+  "word": "on",
+  "start": 2.56
+ },
+ {
+  "word": "an",
+  "start": 2.8
+ },
+ {
+  "word": "engine",
+  "start": 3.04
+ },
+ {
+  "word": "from",
+  "start": 3.44
+ },
+ {
+  "word": "ge,",
+  "start": 3.76
+ },
+ {
+  "word": "rolls-royce,",
+  "start": 4.4
+ },
+ {
+  "word": "or",
+  "start": 5.36
+ },
+ {
+  "word": "pratt",
+  "start": 5.6
+ },
+ {
+  "word": "<unk>",
+  "start": 5.92
+ },
+ {
+  "word": "whitney.",
+  "start": 6.08
+ },
+ {
+  "word": "inside,",
+  "start": 6.72
+ },
+ {
+  "word": "the",
+  "start": 7.44
+ },
+ {
+  "word": "gas",
+  "start": 7.68
+ },
+ {
+  "word": "over",
+  "start": 8.16
+ },
+ {
+  "word": "the",
+  "start": 8.32
+ },
+ {
+  "word": "turbine",
+  "start": 8.4
+ },
+ {
+  "word": "blades",
+  "start": 8.96
+ },
+ {
+  "word": "is",
+  "start": 9.36
+ },
+ {
+  "word": "hotter",
+  "start": 9.6
+ },
+ {
+  "word": "than",
+  "start": 10.0
+ },
+ {
+  "word": "the",
+  "start": 10.16
+ },
+ {
+  "word": "metal",
+  "start": 10.32
+ },
+ {
+  "word": "can",
+  "start": 10.72
+ },
+ {
+  "word": "survive.",
+  "start": 10.88
+ },
+ {
+  "word": "so",
+  "start": 11.84
+ },
+ {
+  "word": "each",
+  "start": 12.0
+ },
+ {
+  "word": "blade",
+  "start": 12.48
+ },
+ {
+  "word": "is",
+  "start": 12.96
+ },
+ {
+  "word": "grown",
+  "start": 13.2
+ },
+ {
+  "word": "as",
+  "start": 13.68
+ },
+ {
+  "word": "one",
+  "start": 13.92
+ },
+ {
+  "word": "crystal,",
+  "start": 14.16
+ },
+ {
+  "word": "hollow,",
+  "start": 15.04
+ },
+ {
+  "word": "breathing",
+  "start": 15.68
+ },
+ {
+  "word": "cool",
+  "start": 16.32
+ },
+ {
+  "word": "air",
+  "start": 16.88
+ },
+ {
+  "word": "through",
+  "start": 17.28
+ },
+ {
+  "word": "tiny",
+  "start": 17.52
+ },
+ {
+  "word": "holes.",
+  "start": 18.08
+ },
+ {
+  "word": "a",
+  "start": 18.88
+ },
+ {
+  "word": "new",
+  "start": 19.04
+ },
+ {
+  "word": "engine",
+  "start": 19.2
+ },
+ {
+  "word": "takes",
+  "start": 19.68
+ },
+ {
+  "word": "about",
+  "start": 20.16
+ },
+ {
+  "word": "10",
+  "start": 20.4
+ },
+ {
+  "word": "years",
+  "start": 20.96
+ },
+ {
+  "word": "and",
+  "start": 21.28
+ },
+ {
+  "word": "about",
+  "start": 21.6
+ },
+ {
+  "word": "$10",
+  "start": 21.92
+ },
+ {
+  "word": "billion",
+  "start": 22.4
+ },
+ {
+  "word": "to",
+  "start": 23.2
+ },
+ {
+  "word": "build.",
+  "start": 23.36
+ },
+ {
+  "word": "that",
+  "start": 24.0
+ },
+ {
+  "word": "is",
+  "start": 24.24
+ },
+ {
+  "word": "why",
+  "start": 24.48
+ },
+ {
+  "word": "the",
+  "start": 24.72
+ },
+ {
+  "word": "hardest",
+  "start": 24.88
+ },
+ {
+  "word": "machine",
+  "start": 25.44
+ },
+ {
+  "word": "in",
+  "start": 25.92
+ },
+ {
+  "word": "the",
+  "start": 26.08
+ },
+ {
+  "word": "sky",
+  "start": 26.24
+ },
+ {
+  "word": "belongs",
+  "start": 26.8
+ },
+ {
+  "word": "to",
+  "start": 27.36
+ },
+ {
+  "word": "so",
+  "start": 27.52
+ },
+ {
+  "word": "few.",
+  "start": 27.76
+ }
+]
